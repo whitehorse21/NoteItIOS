@@ -19,3 +19,5 @@ NotePad.xcworkspace/xcuserdata
    *.pbxuser
    *.xcworkspace
    xcuserdata
+config.bat
+node_modules
